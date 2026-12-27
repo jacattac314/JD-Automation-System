@@ -1,6 +1,8 @@
-# Local-First Job Description Automation System
+# Local-First AI Project Generator
 
-An autonomous system that transforms job descriptions into fully implemented GitHub projects with minimal user intervention.
+An experimental AI-assisted prototype generator that turns technical requirements from job descriptions into project specifications and starter implementations using Gemini and Claude Code.
+
+> **Portfolio context:** This is an independent learning and engineering experiment, not employment verification or a substitute for professional experience. Generated projects are prototypes; code, tests, deployment claims, and personal contributions must be reviewed and described accurately before sharing. The publishing integration is a capability, not evidence that a generated project is production-ready.
 
 ## 📥 Get the App
 
